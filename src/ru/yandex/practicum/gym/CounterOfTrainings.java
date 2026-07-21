@@ -23,6 +23,21 @@ public class CounterOfTrainings implements Comparable<CounterOfTrainings> {
 
     @Override
     public int compareTo(CounterOfTrainings o) {
-        return Integer.compare(o.getCount(), this.getCount());
+        int result = Integer.compare(o.getCount(), this.getCount());
+        if (result != 0) {
+            return result;
+        }
+
+        result = this.coach.getSurname().compareTo(o.coach.getSurname());
+        if (result != 0) {
+            return result;
+        }
+
+        result = this.coach.getName().compareTo(o.coach.getName());
+        if (result != 0) {
+            return result;
+        }
+
+        return this.coach.getMiddleName().compareTo(o.coach.getMiddleName());
     }
 }

@@ -3,7 +3,7 @@ package ru.yandex.practicum.gym;
 import java.util.*;
 
 public class Timetable {
-    private final HashMap<DayOfWeek, TreeMap<TimeOfDay, List<TrainingSession>>> timetable;
+    private final Map<DayOfWeek, TreeMap<TimeOfDay, List<TrainingSession>>> timetable;
 
     public Timetable() {
         this.timetable = new HashMap<>();
